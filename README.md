@@ -8,7 +8,7 @@ frekuensi dan duty cycle kanal 1. Cocok untuk mengintip sinyal PWM, bus
 I2C/SPI/UART, atau keluaran sensor digital tanpa membeli logic analyzer
 benaran.
 
-Video penjelasan (60 detik): link menyusul setelah upload
+Video penjelasan (60 detik): https://youtube.com/shorts/N3Q92LZHH5E
 
 ## Komponen
 
