@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/N3Q92LZHH5E
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * Logic Analyzer Mini 4 Kanal — ESP32 + OLED SSD1306
  * ==================================================
  * Cara kerja singkat:
